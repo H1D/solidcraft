@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="890" height="355" viewBox="0 0 890 355">
+  <title>Tangent extrusions</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="0" y="0" width="890" height="355" fill="#ffffff"/>
+    <text transform="matrix(1 0 0 1 26 35)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#000000"><tspan x="0" y="0">The cut leaves a 6 mm step</tspan></text>
+    <text transform="matrix(1 0 0 1 26 60)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">Side view · x and z in millimetres</tspan></text>
+    <polygon points="62,199 62,109 386,109 386,154 116,154 116,199" fill="#dce9f5" stroke="#1f6fb2" stroke-width="2.4" stroke-miterlimit="10"/>
+    <polyline points="116,154 116,244 386,244 386,154" fill="none" stroke="#999999" stroke-width="1.3" stroke-miterlimit="10" stroke-dasharray="5 4"/>
+    <line x1="116" y1="199" x2="386" y2="199" fill="none" stroke="#999999" stroke-width="1.2" stroke-miterlimit="10" stroke-dasharray="5 4"/>
+    <text transform="matrix(1 0 0 1 189 137)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1f6fb2"><tspan x="0" y="0">Kept solid</tspan></text>
+    <text transform="matrix(1 0 0 1 215 182)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">Removed</tspan></text>
+    <text transform="matrix(1 0 0 1 186 226)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">Cutter outline</tspan></text>
+    <text transform="matrix(1 0 0 1 31 249)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">0</tspan></text>
+    <text transform="matrix(1 0 0 1 31 204)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">5</tspan></text>
+    <text transform="matrix(1 0 0 1 31 159)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">10</tspan></text>
+    <text transform="matrix(1 0 0 1 31 114)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">15</tspan></text>
+    <line x1="62" y1="245" x2="62" y2="251" fill="none" stroke="#999999" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 50 269)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">−36</tspan></text>
+    <line x1="116" y1="245" x2="116" y2="251" fill="none" stroke="#999999" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 104 269)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">−30</tspan></text>
+    <line x1="386" y1="245" x2="386" y2="251" fill="none" stroke="#999999" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 383 269)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">0</tspan></text>
+    <line x1="62" y1="245" x2="62" y2="199" fill="none" stroke="#999999" stroke-miterlimit="10"/>
+    <line x1="62" y1="222" x2="116" y2="222" fill="none" stroke="#999999" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 69 215)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#000000"><tspan x="0" y="0">6 mm</tspan></text>
+    <text transform="matrix(1 0 0 1 24 316)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">At x = 0 the roofs touch along z = 5 to 10 mm.</tspan></text>
+    <line x1="433" y1="20" x2="433" y2="335" fill="none" stroke="#d0d0d0" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 460 35)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#000000"><tspan x="0" y="0">The roofs separate quadratically</tspan></text>
+    <text transform="matrix(1 0 0 1 460 60)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">Gap in nanometres · x in millimetres</tspan></text>
+    <line x1="505" y1="244" x2="845" y2="244" fill="none" stroke="#555555" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 473 249)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">0</tspan></text>
+    <line x1="505" y1="194" x2="845" y2="194" fill="none" stroke="#dddddd" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 473 199)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">10</tspan></text>
+    <line x1="505" y1="144" x2="845" y2="144" fill="none" stroke="#dddddd" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 473 149)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">20</tspan></text>
+    <line x1="505" y1="94" x2="845" y2="94" fill="none" stroke="#dddddd" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 473 99)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">30</tspan></text>
+    <line x1="505" y1="244" x2="505" y2="249" fill="none" stroke="#999999" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 493 269)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">−30</tspan></text>
+    <line x1="618.333" y1="244" x2="618.333" y2="249" fill="none" stroke="#999999" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 606.333 269)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">−20</tspan></text>
+    <line x1="731.667" y1="244" x2="731.667" y2="249" fill="none" stroke="#999999" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 719.667 269)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">−10</tspan></text>
+    <line x1="845" y1="244" x2="845" y2="249" fill="none" stroke="#999999" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 842 269)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">0</tspan></text>
+    <polyline points="845,244 841.6,243.985 838.2,243.94 834.8,243.865 831.4,243.76 828,243.625 824.6,243.46 821.2,243.265 817.8,243.04 814.4,242.785 811,242.5 807.6,242.185 804.2,241.84 800.8,241.465 797.4,241.06 794,240.625 790.6,240.16 787.2,239.665 783.8,239.14 780.4,238.585 777,238 773.6,237.385 770.2,236.74 766.8,236.065 763.4,235.36 760,234.625 756.6,233.86 753.2,233.065 749.8,232.24 746.4,231.385 743,230.5 739.6,229.585 736.2,228.64 732.8,227.665 729.4,226.66 726,225.625 722.6,224.56 719.2,223.465 715.8,222.34 712.4,221.185 709,220 705.6,218.785 702.2,217.54 698.8,216.265 695.4,214.96 692,213.625 688.6,212.26 685.2,210.865 681.8,209.44 678.4,207.985 675,206.5 671.6,204.985 668.2,203.44 664.8,201.865 661.4,200.26 658,198.625 654.6,196.96 651.2,195.265 647.8,193.54 644.4,191.785 641,190 637.6,188.185 634.2,186.34 630.8,184.465 627.4,182.56 624,180.625 620.6,178.66 617.2,176.665 613.8,174.64 610.4,172.585 607,170.5 603.6,168.385 600.2,166.24 596.8,164.065 593.4,161.86 590,159.625 586.6,157.36 583.2,155.065 579.8,152.74 576.4,150.385 573,148 569.6,145.585 566.2,143.14 562.8,140.665 559.4,138.16 556,135.625 552.6,133.06 549.2,130.465 545.8,127.84 542.4,125.185 539,122.5 535.6,119.785 532.2,117.04 528.8,114.265 525.4,111.46 522,108.625 518.6,105.76 515.2,102.865 511.8,99.94 508.4,96.985 505,94" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-miterlimit="10"/>
+    <polygon points="508.6,94 508.477,94.932 508.118,95.8 507.546,96.546 506.8,97.118 505.932,97.477 505,97.6 504.068,97.477 503.2,97.118 502.454,96.546 501.882,95.8 501.523,94.932 501.4,94 501.523,93.068 501.882,92.2 502.454,91.454 503.2,90.882 504.068,90.523 505,90.4 505.932,90.523 506.8,90.882 507.546,91.454 508.118,92.2 508.477,93.068" fill="#1f6fb2"/>
+    <polygon points="848.6,244 848.477,244.932 848.118,245.8 847.546,246.546 846.8,247.118 845.932,247.477 845,247.6 844.068,247.477 843.2,247.118 842.454,246.546 841.882,245.8 841.523,244.932 841.4,244 841.523,243.068 841.882,242.2 842.454,241.454 843.2,240.882 844.068,240.523 845,240.4 845.932,240.523 846.8,240.882 847.546,241.454 848.118,242.2 848.477,243.068" fill="#1f6fb2"/>
+    <text transform="matrix(1 0 0 1 588 128)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1f6fb2"><tspan x="0" y="0">Gap = 30 (x / 30)² nm</tspan></text>
+    <text transform="matrix(1 0 0 1 737 208)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">Tangency</tspan></text>
+    <line x1="804" y1="204" x2="842" y2="239" fill="none" stroke="#999999" stroke-width="1.3" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 460 316)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">The gap vanishes only at the shared edge.</tspan></text>
+  </g>
+</svg>
